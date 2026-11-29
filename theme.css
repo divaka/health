@@ -712,3 +712,56 @@ body[data-fox-auth="out"] .sidebar-logout { color: #fff; background: var(--pulse
 .fox-gate[hidden], .fox-gate-btn[hidden] { display: none !important; }
 
 .fw-src { display: block; margin-top: 2px; font-size: 10.5px; font-weight: 500; color: var(--muted, #6b7280); letter-spacing: .04em; }
+
+
+.pcard {
+  position: relative; overflow: hidden; margin-bottom: 14px; padding: 18px 20px 16px; border-radius: 20px;
+  background: linear-gradient(160deg, color-mix(in srgb, var(--pc) 9%, #fff) 0%, #fff 55%);
+  border: 1px solid color-mix(in srgb, var(--pc) 18%, var(--line)); box-shadow: var(--shadow-1);
+}
+.pcard::before { content: ''; position: absolute; inset: 0 0 auto; height: 4px; background: linear-gradient(90deg, var(--pc), color-mix(in srgb, var(--pc) 40%, #fff)); }
+.pcard-top { display: flex; align-items: center; gap: 14px; }
+.pcard-av {
+  flex: 0 0 48px; height: 48px; border-radius: 16px; display: grid; place-items: center;
+  font-family: var(--serif); font-size: 22px; font-weight: 700; color: #fff;
+  background: linear-gradient(140deg, var(--pc), color-mix(in srgb, var(--pc) 65%, #16203a));
+  box-shadow: 0 6px 16px -6px color-mix(in srgb, var(--pc) 70%, transparent);
+}
+.pcard-id { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.pcard-id b { font-family: var(--serif); font-size: 21px; color: var(--ink); line-height: 1.2; }
+.pcard-id small { font-size: 12.5px; color: var(--ink-soft); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pcard-link {
+  flex: none; display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; border-radius: 999px;
+  font-size: 13px; font-weight: 600; color: var(--ink); text-decoration: none;
+  background: #fff; border: 1px solid var(--line); transition: background .18s var(--ease), color .18s var(--ease), border-color .18s var(--ease);
+}
+.pcard-link span { transition: transform .18s var(--ease); }
+.pcard-link:hover { background: var(--pc); border-color: var(--pc); color: #fff; }
+.pcard-link:hover span { transform: translateX(3px); }
+.pcard-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 16px 0 12px; }
+.pcard-st { padding: 10px 12px; border-radius: 14px; background: rgba(255,255,255,.8); border: 1px solid var(--line); display: flex; align-items: baseline; gap: 6px; }
+.pcard-st b { font-family: var(--serif); font-size: 26px; line-height: 1; color: var(--ink); font-variant-numeric: tabular-nums; }
+.pcard-st span { font-size: 12.5px; color: var(--ink-soft); }
+.pcard-st.is-bad { background: color-mix(in srgb, var(--pulse) 9%, #fff); border-color: color-mix(in srgb, var(--pulse) 30%, #fff); }
+.pcard-st.is-bad b, .pcard-st.is-bad span { color: var(--pulse); }
+.pcard-st.is-ok { background: color-mix(in srgb, var(--calm) 9%, #fff); border-color: color-mix(in srgb, var(--calm) 30%, #fff); }
+.pcard-st.is-ok b { color: var(--calm); }
+.pcard-bar { display: flex; height: 6px; border-radius: 999px; overflow: hidden; background: var(--paper-2); }
+.pcard-bar i { display: block; height: 100%; }
+.pcard-bar .b-over { background: var(--pulse); }
+.pcard-bar .b-open { background: color-mix(in srgb, var(--pc) 55%, #fff); }
+.pcard-bar .b-done { background: var(--calm); }
+.pcard-next { display: flex; align-items: baseline; gap: 10px; margin-top: 12px; font-size: 13.5px; color: var(--ink); min-width: 0; }
+.pcard-next small { flex: none; padding: 2px 8px; border-radius: 6px; font-size: 11px; font-weight: 700; letter-spacing: .12em; color: var(--pc); background: color-mix(in srgb, var(--pc) 12%, #fff); }
+.pcard-next span { flex: 1; min-width: 0; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pcard-next em { flex: none; font-style: normal; font-size: 12px; color: var(--ink-soft); }
+.pcard-next.is-bad em { color: var(--pulse); font-weight: 600; }
+@media (max-width: 720px) {
+  .pcard { padding: 14px 14px 12px; }
+  .pcard-av { flex-basis: 40px; height: 40px; font-size: 18px; border-radius: 13px; }
+  .pcard-id b { font-size: 18px; }
+  .pcard-st { flex-direction: column; gap: 2px; padding: 8px 10px; }
+  .pcard-st b { font-size: 22px; }
+  .pcard-next { flex-wrap: wrap; }
+  .pcard-next span { white-space: normal; }
+}
