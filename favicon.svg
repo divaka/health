@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- 健康儀表板：愛心＋心跳線 -->
+  <rect width="64" height="64" rx="14" fill="#E0435C"/>
+  <path fill="#fff" d="M32 52S10 39 10 24a11 11 0 0 1 22-2 11 11 0 0 1 22 2c0 15-22 28-22 28z"/>
+  <path d="M13 33h11l4-8 6 15 4-7h13" fill="none" stroke="#E0435C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
