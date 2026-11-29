@@ -710,3 +710,5 @@ table.trend td.ok { background: var(--calm-soft) !important; color: #0d5e4e !imp
 body[data-fox-auth="out"] .sidebar-logout { color: #fff; background: var(--pulse); border-color: var(--pulse); }
 
 .fox-gate[hidden], .fox-gate-btn[hidden] { display: none !important; }
+
+.fw-src { display: block; margin-top: 2px; font-size: 10.5px; font-weight: 500; color: var(--muted, #6b7280); letter-spacing: .04em; }
